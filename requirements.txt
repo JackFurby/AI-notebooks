@@ -4,3 +4,4 @@ langchain==1.2.*
 langchain-text-splitters==1.1.*
 langchain-community==0.4.*
 langchain_ollama==1.1.*
+ollama==0.6.*
